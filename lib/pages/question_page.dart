@@ -147,7 +147,7 @@ class _QuestionPage extends State<QuestionPage>{
                 backgroundColor: WidgetStatePropertyAll(Colors.deepPurple), 
                 elevation: WidgetStatePropertyAll(12)
               ),
-              child: Text("Bonjour"),
+              child: Text("Suivant"),
               )
           ],
         ),

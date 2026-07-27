@@ -54,6 +54,7 @@ class _TodoPage extends State<TodoPage>{
 
  @override
   void initState() {
+    super.initState();
     fetchTodos();
   }
 

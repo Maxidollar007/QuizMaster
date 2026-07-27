@@ -21,7 +21,7 @@ class _AddQuestionPage extends State<AddQuestionPage> {
         centerTitle: true,
       ),
       body: SingleChildScrollView(
-        padding: EdgeInsets.all(12),
+        padding: const EdgeInsets.all(12),
         child: Form(
           key: _formKey,
           child: Column(
@@ -117,7 +117,7 @@ class _AddQuestionPage extends State<AddQuestionPage> {
         ),
       ),
       bottomNavigationBar: Padding(
-        padding: EdgeInsetsGeometry.all(12),
+        padding: const EdgeInsetsGeometry.all(12),
         child: ElevatedButton(
           style: ButtonStyle(
             backgroundColor: WidgetStatePropertyAll(Colors.purple),

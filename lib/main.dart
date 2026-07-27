@@ -6,6 +6,7 @@ import 'package:todo_list_appflutter/pages/home_page.dart';
 import 'package:todo_list_appflutter/pages/parametre_page.dart';
 import 'package:todo_list_appflutter/pages/question_page.dart';
 import 'package:todo_list_appflutter/pages/question_res_page.dart';
+import 'package:todo_list_appflutter/pages/sign_up_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -16,6 +17,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext build) {
+    
     return MaterialApp(
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
@@ -29,6 +31,7 @@ class MyApp extends StatelessWidget {
         '/playQuiz': (context) => QuestionPage(),
         '/question': (context) => QuestionResPage(),
         '/addQuestion':(context)=>AddQuestionPage(),
+        '/signUpPage':(context)=>SignUpPage(),
         '/historique': (context) => HistoriquePage(),
       },
     );

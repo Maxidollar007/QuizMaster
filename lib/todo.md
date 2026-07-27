@@ -1,0 +1,5 @@
+- Gérer le chargement de l'application 
+- Song de l'application 
+- Travailler sur sqlite
+- Travailler sur le thème sombre/ clair
+- Hive après 
