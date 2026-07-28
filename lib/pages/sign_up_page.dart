@@ -49,7 +49,7 @@ class _SignUpPage extends State<SignUpPage> {
                     CircleAvatar(
                       backgroundColor: const Color.fromARGB(255, 211, 211, 211),
                       radius: 60,
-                      child: valueDrop=="M"? 
+                      child: valueDrop=="F"? 
                       const Icon(
                         Icons.girl_outlined,
                         size: 80,

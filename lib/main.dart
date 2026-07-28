@@ -3,6 +3,7 @@ import 'package:todo_list_appflutter/pages/add_question_page.dart';
 import 'package:todo_list_appflutter/pages/categorie_page.dart';
 import 'package:todo_list_appflutter/pages/historique_page.dart';
 import 'package:todo_list_appflutter/pages/home_page.dart';
+import 'package:todo_list_appflutter/pages/loading_page.dart';
 import 'package:todo_list_appflutter/pages/parametre_page.dart';
 import 'package:todo_list_appflutter/pages/question_page.dart';
 import 'package:todo_list_appflutter/pages/question_res_page.dart';
@@ -25,7 +26,8 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       initialRoute: '/',
       routes: {
-        '/': (context) => HomePage(),
+        '/': (context) => LoadingPage(),
+        '/home': (context) => HomePage(),
         '/categorie': (context) => CategoriePage(),
         '/parametre': (context) => ParametrePage(),
         '/playQuiz': (context) => QuestionPage(),
