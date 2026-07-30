@@ -1,30 +1,33 @@
 import 'package:flutter/material.dart';
 
-Widget progessBar(String title, Color? colors, int value){
+Widget progessBar(String title, Color? colors, int value) {
+  final percent = (value.clamp(0, 100)) / 100;
   return Padding(
-    padding: EdgeInsetsGeometry.symmetric(vertical: 8),
+    padding: const EdgeInsets.symmetric(vertical: 8),
     child: Column(
-      spacing: 10.0,
       mainAxisAlignment: MainAxisAlignment.start,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          "Question 2/10 ",
-          style: TextStyle(
-            color: Colors.black,
-            fontWeight: FontWeight.w900
+          title,
+          style: const TextStyle(
+            color: Colors.black87,
+            fontWeight: FontWeight.w700,
+            fontSize: 14,
+            letterSpacing: 0.2,
           ),
-          ), 
-          LinearProgressIndicator(
-            value : value/100, 
+        ),
+        const SizedBox(height: 8),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(20),
+          child: LinearProgressIndicator(
+            value: percent,
             color: colors ?? Colors.red,
-            minHeight: 10,
-            backgroundColor: Colors.grey[300],
-            borderRadius: BorderRadius.circular(12),
-
-          )
+            minHeight: 12,
+            backgroundColor: Colors.grey[200],
+          ),
+        ),
       ],
-    )
+    ),
   );
-
 }
